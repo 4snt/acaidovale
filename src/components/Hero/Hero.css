@@ -39,7 +39,7 @@
 }
 
 .title-second-line {
-  color: #48C6E0;
+  color: var(--tertiary-color);
 }
 
 .subtitle {
@@ -96,7 +96,7 @@
 }
 
 .indicator.active {
-  background-color: #68EFEB;
+  background-color: var(--secondary-color);
   transform: scale(1.3);
 }
 

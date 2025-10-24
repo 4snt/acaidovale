@@ -1,7 +1,7 @@
 .residential-features {
     width: 100%;
     padding: 40px;
-    background: #ffffff;
+    background: var(--background-color);
 }
 
 .feature-container {
@@ -18,19 +18,19 @@
 }
 
 .feature-text h2 {
-    color: #263982;
+    color: var(--primary-color);
     font-size: 28px;
     margin-bottom: 10px;
 }
 
 .feature-text p {
     font-size: 16px;
-    color: #555;
+    color: var(--text-color);
     line-height: 1.6;
 }
 
 .cta-button {
-    background: #001f3f;
+    background: var(--primary-color);
     color: #fff;
     padding: 10px 20px;
     border: none;
@@ -40,7 +40,7 @@
 }
 
 .cta-button:hover {
-    background: #004080;
+    background: var(--secondary-color);
 }
 
 .feature-image img {
@@ -55,7 +55,7 @@
 }
 
 .popular-services h2 {
-    color: #263982;
+    color: var(--primary-color);
     font-size: 24px;
     margin-bottom: 10px;
 }
@@ -86,5 +86,5 @@
 
 .service-card h3 {
     font-size: 18px;
-    color: #333;
+    color: var(--text-color);
 } 

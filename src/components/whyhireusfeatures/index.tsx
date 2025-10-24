@@ -25,9 +25,15 @@ const WhyHireUs: React.FC = () => {
     });
   };
 
-  const contentText = `Hiring a professional cleaning company like ours means investing in a healthier and more productive environment. Our highly trained and experienced team uses cutting-edge products and techniques to ensure a deep and efficient clean, exceeding our clients' expectations. Furthermore, we offer flexible scheduling and personalized services tailored to your specific needs, whether for your home or business.
+  const contentText = `Por que escolher o Açaí do Vale?
 
-By choosing our services, you'll have more free time to dedicate to the activities that truly matter, without worrying about cleaning. Our commitment is to your satisfaction and well-being, providing a clean, organized, and worry-free environment. Trust in our experience and professionalism to take care of your space, ensuring an impeccable and pleasant environment for you, your family, or your employees.`;
+- Sabor autêntico de Diamantina
+- Delivery rápido e eficiente
+- Ingredientes selecionados e frescos
+- Opções para todos os gostos: tradicional, toppings, combos
+- Atendimento cordial e personalizado
+
+Ao pedir conosco, você garante qualidade, tradição e praticidade. Experimente o melhor açaí da cidade e descubra por que somos referência em Diamantina!`;
 
   return (
     <div className="whyhireusContainer">
@@ -35,20 +41,20 @@ By choosing our services, you'll have more free time to dedicate to the activiti
         <div className="whyhireusLeft">
           <div className="whyhireusCards">
             <div className="whyhireusCard">
-              <h3>Qualified Professionals</h3>
-              <p>Our team is highly trained and experienced</p>
+              <h3>Sabor de Diamantina</h3>
+              <p>Açaí autêntico, feito para você</p>
             </div>
             <div className="whyhireusCard">
-              <h3>Quality Products</h3>
-              <p>We use state-of-the-art cleaning products</p>
+              <h3>Delivery Ágil</h3>
+              <p>Receba em casa, fresquinho e gelado</p>
             </div>
             <div className="whyhireusCard">
-              <h3>Flexibility</h3>
-              <p>Flexible scheduling according to your needs</p>
+              <h3>Personalização</h3>
+              <p>Monte seu pedido como quiser</p>
             </div>
             <div className="whyhireusCard">
-              <h3>Satisfaction Guaranteed</h3>
-              <p>Committed to your complete satisfaction</p>
+              <h3>Atendimento Especial</h3>
+              <p>Equipe cordial e pronta para ajudar</p>
             </div>
           </div>
         </div>

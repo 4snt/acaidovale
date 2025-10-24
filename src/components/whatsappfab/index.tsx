@@ -16,7 +16,7 @@ export const WhatsAppFab: React.FC = () => {
           backgroundColor: '#128C7E',
         }
       }}
-      href="https://wa.me/19782235773" // Substitua SEUNUMERO pelo número com código do país
+  href="https://wa.me/5511999999999" // Substitua pelo número com código do país (ex.: 5511999999999)
       target="_blank"
       rel="noopener noreferrer"
     >

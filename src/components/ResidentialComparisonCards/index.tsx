@@ -4,58 +4,46 @@ import "./ResidentialCards.css";
 const ResidentialComparisonCards: React.FC = () => {
   return (
     <div className="comparison-container">
-      {/* Regular Residential Cleaning */}
+      {/* Combo Família */}
       <div className="card regular-clean">
-        <h2>Regular Residential Cleaning</h2>
-        <p>Weekly/Monthly Maintenance</p>
+        <h2>Combo Família</h2>
+        <p>Ideal para compartilhar</p>
         <hr />
         <ul>
-          <li>✔ Dusting All Surfaces</li>
-          <li>✔ Vacuuming Carpets & Rugs</li>
-          <li>✔ Mopping Hard Floors</li>
-          <li>✔ Cleaning Bathrooms</li>
-          <li>✔ Wiping Kitchen Surfaces</li>
-          <li>✔ Emptying Trash Bins</li>
-          <li>✔ Cleaning Mirrors</li>
-          <li>✔ Changing Bed Linens</li>
+          <li>✔ Porções grandes</li>
+          <li>✔ Vários toppings inclusos</li>
+          <li>✔ Preço especial</li>
+          <li>✔ Entrega para grupos</li>
         </ul>
-        <button className="btn">Book Now</button>
+        <button className="btn">Peça o combo</button>
       </div>
 
-      {/* Deep Residential Cleaning */}
+      {/* Açaí na Tigela */}
       <div className="card deep-clean">
-        <h2>Deep Residential Cleaning</h2>
-        <p>Thorough Cleaning Service</p>
+        <h2>Açaí na Tigela</h2>
+        <p>Experiência completa</p>
         <hr />
         <ul>
-          <li>✔ All Regular Cleaning Services</li>
-          <li>✔ Cleaning Inside Appliances</li>
-          <li>✔ Detailed Kitchen Cleaning</li>
-          <li>✔ Cleaning Inside Cabinets</li>
-          <li>✔ Washing Windows</li>
-          <li>✔ Cleaning Light Fixtures</li>
-          <li>✔ Baseboard Cleaning</li>
-          <li>✔ Carpet Spot Treatment</li>
+          <li>✔ Açaí cremoso</li>
+          <li>✔ Frutas frescas</li>
+          <li>✔ Toppings à escolha</li>
+          <li>✔ Entrega rápida</li>
         </ul>
-        <button className="btn">Get a Quote</button>
+        <button className="btn">Monte sua tigela</button>
       </div>
 
-      {/* Moving Out Cleaning */}
+      {/* Delivery Express */}
       <div className="card move-out">
-        <h2>Moving Out Cleaning</h2>
-        <p>Complete Property Cleanup</p>
+        <h2>Delivery Express</h2>
+        <p>Receba em minutos</p>
         <hr />
         <ul>
-          <li>✔ All Deep Cleaning Services</li>
-          <li>✔ Cleaning Inside Oven & Fridge</li>
-          <li>✔ Cleaning Wardrobes & Closets</li>
-          <li>✔ Wall Washing</li>
-          <li>✔ Cleaning Behind Furniture</li>
-          <li>✔ Removing Limescale & Stains</li>
-          <li>✔ Final Inspection</li>
-          <li>✔ Move-Out Certification</li>
+          <li>✔ Pedido fácil pelo site</li>
+          <li>✔ Entrega em toda Diamantina</li>
+          <li>✔ Atendimento ágil</li>
+          <li>✔ Satisfação garantida</li>
         </ul>
-        <button className="btn">Schedule Service</button>
+        <button className="btn">Peça delivery</button>
       </div>
     </div>
   );

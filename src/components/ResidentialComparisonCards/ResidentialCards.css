@@ -16,14 +16,14 @@
 }
 
 .regular-clean {
-    background: linear-gradient(to bottom right, #4CAF50, #8BC34A);
+    background: linear-gradient(to bottom right, var(--secondary-color), var(--tertiary-color));
 }
 
 .deep-clean {
-    background: linear-gradient(to bottom right, #2196F3, #03A9F4);
+    background: linear-gradient(to bottom right, var(--primary-color), var(--secondary-color));
 }
 
 .move-out {
-    background: linear-gradient(to bottom right, #F44336, #E91E63);
+    background: linear-gradient(to bottom right, var(--tertiary-color), var(--primary-color));
 }
 

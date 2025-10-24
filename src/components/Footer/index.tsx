@@ -20,11 +20,11 @@ const Footer = () => {
       <div className="footer-container">
         {/* Column 1: Logo and description */}
         <div className="footer-column">
-          <div className="footer-logo" onClick={() => navigate('/')}>
-            <img src={logo} alt="Achei LLC Logo" />
+          <div className="footer-logo" onClick={() => navigate('/') }>
+            <img src={logo} alt="Açaí do Vale Logo" />
           </div>
           <p className="footer-description">
-            Your complete solution in technology and innovation.
+            Delivery de açaí fresquinho e natural. Peça e receba rapidinho!
           </p>
         </div>
 
@@ -58,16 +58,16 @@ const Footer = () => {
             </button>
           </form>
           <div className="footer-social">
-            <a href="https://www.instagram.com/daltocleaning/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
               <FontAwesomeIcon icon={faInstagram} />
             </a>
-            <a href="https://www.facebook.com/profile.php?id=61571827570447" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
               <FontAwesomeIcon icon={faFacebook} />
             </a>
-            <a href="tel:7813164829" aria-label="Phone">
+            <a href="tel:+5511999999999" aria-label="Phone">
               <FontAwesomeIcon icon={faPhone} />
             </a>
-            <a href="https://wa.me/19782235773" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
               <FontAwesomeIcon icon={faWhatsapp} />
             </a>
           </div>
@@ -75,11 +75,11 @@ const Footer = () => {
       </div>
       <div className="footer-bottom">
         <p className="footer-copyright">
-          © {currentYear} Achei Solutions Inc. All rights reserved.
+          © {currentYear} Açaí do Vale. Todos os direitos reservados.
         </p>
         <div className="footer-policy">
-          <a onClick={() => navigate('/privacy')}>Privacy Policy</a>
-          <span className="footer-cookie-settings">Cookie Settings</span>
+          <a onClick={() => navigate('/privacy')}>Política de Privacidade</a>
+          <span className="footer-cookie-settings">Configurações de Cookies</span>
         </div>
       </div>
     </footer>

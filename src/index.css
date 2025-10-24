@@ -1,11 +1,17 @@
 :root {
   font-family: 'Roboto', system-ui, -apple-system, sans-serif;
-  line-height: 1.5;
+    line-height: 1.5;
   font-weight: 400;
-
+  --primary-color: #4a2c5a;
+  --primary-color-rgb: 74, 44, 90;
+  --secondary-color: #a16e83;
+  --secondary-color-rgb: 161, 110, 131;
+  --tertiary-color: #d4acbf;
+  --background-color: #fcf9f9;
+  --text-color: #333333;
   color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #fcfff9;
+  color: var(--text-color);
+  background-color: var(--background-color);
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;

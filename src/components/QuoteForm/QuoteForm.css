@@ -1,10 +1,10 @@
 /* Color Palette */
 :root {
-    --marian-blue: #263982;
-    --celtic-blue: #286EBE;
-    --picton-blue: #49ABE4;
-    --pigment-green: #229943;
-    --malachite: #20D955;
+    --marian-blue: var(--primary-color);
+    --celtic-blue: var(--secondary-color);
+    --picton-blue: var(--tertiary-color);
+    --pigment-green: var(--secondary-color);
+    --malachite: var(--tertiary-color);
   }
   
   /* Container for everything */
@@ -16,8 +16,8 @@
     border-radius: 8px;
     position: relative;
     z-index: 4;
-    border: 2px solid var(--marian-blue);
-    box-shadow: 0 4px 8px rgba(38, 57, 130, 0.1);
+    border: 2px solid var(--primary-color);
+    box-shadow: 0 4px 8px rgba(var(--primary-color-rgb), 0.1);
     height: auto;
     max-height: 90vh; /* Limita altura máxima */
     overflow-y: auto; /* Permite rolagem se necessário */
@@ -180,7 +180,7 @@
     text-align: center;
     margin-bottom: 20px;
     font-size: 1.2rem;
-    color: var(--marian-blue);
+    color: var(--primary-color);
     font-weight: 600;
   }
   
@@ -196,17 +196,17 @@
     width: 100%;
     padding: 12px;
     margin-bottom: 15px;
-    border: 1px solid var(--marian-blue);
+    border: 1px solid var(--primary-color);
     border-radius: 6px;
     background: rgba(255, 255, 255, 0.95);
     font-size: 15px;
-    color: var(--marian-blue);
+    color: var(--primary-color);
     transition: all 0.3s ease;
   }
   
   .quote-form input::placeholder,
   .quote-form select {
-    color: var(--marian-blue);
+    color: var(--primary-color);
     opacity: 0.8;
   }
   
@@ -230,9 +230,9 @@
   }
   
   .contact-toggle button.active {
-    background: var(--marian-blue);
+    background: var(--primary-color);
     color: white;
-    border-color: var(--marian-blue);
+    border-color: var(--primary-color);
   }
   
   /* Date + Rating Inline Row */
@@ -253,7 +253,7 @@
     border-radius: 6px;
     background: rgba(255, 255, 255, 0.9);
     font-size: 15px;
-    color: #333;
+    color: var(--text-color);
   }
   
   /* Inline Rating */
@@ -267,18 +267,18 @@
   
   .stars {
     font-size: 1rem; /* Smaller star size */
-    color: #FFD700;
+    color: var(--tertiary-color);
     margin-bottom: 5px;
   }
   
   .rating-text {
     font-size: 0.85rem;
-    color: var(--marian-blue);
+    color: var(--primary-color);
   }
   
   /* Submit Button */
   .submit-button {
-    background-color: var(--marian-blue);
+    background-color: var(--primary-color);
     color: white;
     border: none;
     cursor: pointer;
@@ -287,7 +287,7 @@
   }
   
   .submit-button:hover {
-    background-color: #1d2c6b; /* Slightly darker blue on hover */
+    background-color: var(--secondary-color);
   }
   
   /* GDPR Modal */
@@ -332,12 +332,12 @@
   }
   
   .modal-buttons button:last-child {
-    background-color: #4CAF50; /* or var(--pigment-green) if you prefer */
+    background-color: var(--secondary-color); /* or var(--pigment-green) if you prefer */
   }
   
   .gdpr-modal h3 {
     margin-top: 0;
-    color: #4CAF50;
+    color: var(--secondary-color);
   }
   
   .gdpr-modal p {
@@ -376,11 +376,11 @@
     border: none;
     font-size: 1.5rem;
     cursor: pointer;
-    color: #666;
+    color: var(--text-color);
   }
   
   .close-modal:hover {
-    color: #333;
+    color: var(--text-color);
   }
   
   /* Específico para 720p e resoluções similares */

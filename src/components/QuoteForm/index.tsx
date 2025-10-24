@@ -98,25 +98,25 @@ export const QuoteForm: React.FC<QuoteFormProps> = ({ isModal = false, onClose }
             <button className="close-modal" onClick={onClose}>
               &times;
             </button>
-            <h2 className="tagline">"Request a quote and enjoy guaranteed quality services!"</h2>
+            <h2 className="tagline">"Peça delivery e receba o melhor açaí na sua casa!"</h2>
 
             <form className="quote-form" onSubmit={handleSubmit}>
               <input
                 type="text"
-                placeholder="Your Name"
+                placeholder="Seu nome"
                 value={formData.name}
                 onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                 required
               />
 
               <div className="contact-row">
-                <input
-                  type={contactType === 'email' ? 'email' : 'tel'}
-                  placeholder={contactType === 'email' ? 'Email Address' : 'Phone Number'}
-                  value={formData.contact}
-                  onChange={(e) => setFormData({ ...formData, contact: e.target.value })}
-                  required
-                />
+                  <input
+                    type={contactType === 'email' ? 'email' : 'tel'}
+                    placeholder={contactType === 'email' ? 'Email' : 'Telefone'}
+                    value={formData.contact}
+                    onChange={(e) => setFormData({ ...formData, contact: e.target.value })}
+                    required
+                  />
                 <div className="contact-toggle">
                   <button
                     type="button"
@@ -130,7 +130,7 @@ export const QuoteForm: React.FC<QuoteFormProps> = ({ isModal = false, onClose }
                     className={contactType === 'cellphone' ? 'active' : ''}
                     onClick={() => setContactType('cellphone')}
                   >
-                    Phone
+                    Telefone
                   </button>
                 </div>
               </div>
@@ -140,17 +140,18 @@ export const QuoteForm: React.FC<QuoteFormProps> = ({ isModal = false, onClose }
                 onChange={(e) => setFormData({ ...formData, service: e.target.value })}
                 required
               >
-                <option value="">Select a Service</option>
-                <option value="residential">Residential Cleaning</option>
-                <option value="commercial">Commercial Cleaning</option>
-                <option value="deep">Deep Cleaning</option>
+                <option value="">Selecione seu pedido</option>
+                <option value="tradicional">Açaí Tradicional (delivery)</option>
+                <option value="toppings">Açaí com Toppings (delivery)</option>
+                <option value="tigela">Açaí na Tigela (delivery)</option>
+                <option value="combo">Combo Família</option>
               </select>
 
               <Box sx={{ width: '100%' }}>
                 <input
                   ref={datePickerRef}
                   type="text"
-                  placeholder="Select Date & Time"
+                  placeholder="Selecione data e hora"
                   className="date-picker-input"
                   readOnly
                 />
@@ -158,11 +159,11 @@ export const QuoteForm: React.FC<QuoteFormProps> = ({ isModal = false, onClose }
 
               <div className="rating-inline">
                 <div className="stars">★ ★ ★ ★ ★</div>
-                <p className="rating-text">5/5 • Over 150 positive reviews</p>
+                <p className="rating-text">5/5 • Mais de 150 avaliações positivas</p>
               </div>
 
               <button type="submit" className="submit-button">
-                Request Quote
+                Solicitar Pedido
               </button>
             </form>
           </div>
@@ -170,40 +171,40 @@ export const QuoteForm: React.FC<QuoteFormProps> = ({ isModal = false, onClose }
       )}
 
       <div className={`quote-form-container ${!isModal ? 'expanded' : ''}`}>
-        <h2 className="tagline">"Request a quote and enjoy guaranteed quality services!"</h2>
+  <h2 className="tagline">"Faça seu pedido e saboreie nosso açaí premium!"</h2>
 
         <form className="quote-form" onSubmit={handleSubmit}>
           <input
             type="text"
-            placeholder="Your Name"
+            placeholder="Seu nome"
             value={formData.name}
             onChange={(e) => setFormData({ ...formData, name: e.target.value })}
             required
           />
 
           <div className="contact-row">
-            <input
-              type={contactType === 'email' ? 'email' : 'tel'}
-              placeholder={contactType === 'email' ? 'Email Address' : 'Phone Number'}
-              value={formData.contact}
-              onChange={(e) => setFormData({ ...formData, contact: e.target.value })}
-              required
-            />
+              <input
+                type={contactType === 'email' ? 'email' : 'tel'}
+                placeholder={contactType === 'email' ? 'Email' : 'Telefone'}
+                value={formData.contact}
+                onChange={(e) => setFormData({ ...formData, contact: e.target.value })}
+                required
+              />
             <div className="contact-toggle">
-              <button
-                type="button"
-                className={contactType === 'email' ? 'active' : ''}
-                onClick={() => setContactType('email')}
-              >
-                Email
-              </button>
-              <button
-                type="button"
-                className={contactType === 'cellphone' ? 'active' : ''}
-                onClick={() => setContactType('cellphone')}
-              >
-                Phone
-              </button>
+                  <button
+                    type="button"
+                    className={contactType === 'email' ? 'active' : ''}
+                    onClick={() => setContactType('email')}
+                  >
+                    Email
+                  </button>
+                  <button
+                    type="button"
+                    className={contactType === 'cellphone' ? 'active' : ''}
+                    onClick={() => setContactType('cellphone')}
+                  >
+                    Telefone
+                  </button>
             </div>
           </div>
 
@@ -212,17 +213,17 @@ export const QuoteForm: React.FC<QuoteFormProps> = ({ isModal = false, onClose }
             onChange={(e) => setFormData({ ...formData, service: e.target.value })}
             required
           >
-            <option value="">Select a Service</option>
-            <option value="residential">Residential Cleaning</option>
-            <option value="commercial">Commercial Cleaning</option>
-            <option value="deep">Deep Cleaning</option>
+            <option value="">Selecione um item</option>
+            <option value="tradicional">Açaí Tradicional</option>
+            <option value="toppings">Açaí com Toppings</option>
+            <option value="tigela">Açaí na Tigela</option>
           </select>
 
           <Box sx={{ width: '100%' }}>
             <input
               ref={datePickerRef}
               type="text"
-              placeholder="Select Date & Time"
+              placeholder="Selecione data e hora"
               className="date-picker-input"
               readOnly
             />
@@ -230,11 +231,11 @@ export const QuoteForm: React.FC<QuoteFormProps> = ({ isModal = false, onClose }
 
           <div className="rating-inline">
             <div className="stars">★ ★ ★ ★ ★</div>
-            <p className="rating-text">5/5 • Over 150 positive reviews</p>
+            <p className="rating-text">5/5 • Mais de 150 avaliações positivas</p>
           </div>
 
           <button type="submit" className="submit-button">
-            Request Quote
+            Solicitar Pedido
           </button>
         </form>
       </div>

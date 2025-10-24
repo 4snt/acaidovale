@@ -25,8 +25,8 @@ export const Hero: React.FC<HeroProps> = ({ variant, isDesktop }) => {
   }, []);
 
   const slideTexts = {
-    title: "Professional Cleaning\nYou Can Trust",
-    subtitle: "Making your space spotless, one room at a time"
+    title: "Delivery de Açaí Fresquinho",
+    subtitle: "Peça agora e receba em casa! Rápido, gelado e delicioso."
   };
 
   return (
@@ -38,13 +38,13 @@ export const Hero: React.FC<HeroProps> = ({ variant, isDesktop }) => {
       )}
       
       <div className="social-media-container">
-        <a href="https://www.facebook.com/profile.php?id=61571827570447" target="_blank" rel="noopener noreferrer">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
           <FontAwesomeIcon icon={faFacebook} />
         </a>
-        <a href="https://www.instagram.com/daltocleaning/" target="_blank" rel="noopener noreferrer">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
           <FontAwesomeIcon icon={faInstagram} />
         </a>
-        <a href="https://wa.me/19782235773" target="_blank" rel="noopener noreferrer">
+        <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer">
           <FontAwesomeIcon icon={faWhatsapp} />
         </a>
       </div>
@@ -61,7 +61,7 @@ export const Hero: React.FC<HeroProps> = ({ variant, isDesktop }) => {
               </span>
             ))}
           </h1>
-          <p className="subtitle" style={{ color: '#48C6E0' }}>{slideTexts.subtitle}</p>
+          <p className="subtitle" style={{ color: '#7B1FA2' }}>{slideTexts.subtitle}</p>
         </div>
       </div>
 

@@ -4,9 +4,9 @@
   align-items: center;
   height: 100px;
   padding: 0 0.5%;
-  background-color: #02213B; 
+  background-color: var(--primary-color);
   width: 100%;
-  border-bottom: 2px solid #ffffff; 
+  border-bottom: 2px solid var(--tertiary-color);
 }
 
 .navbar-logo {
@@ -33,7 +33,7 @@
 
 .phone-number a {
   text-decoration: none;
-  color: #20D955; /* Azul mais escuro */
+  color: var(--tertiary-color);
   font-weight: bold;
   font-size: 1.3rem;
   white-space: nowrap;
@@ -41,7 +41,7 @@
 
 .quote-btn {
   padding: 0.8rem 1.5rem;
-  background-color: #229943;
+  background-color: var(--secondary-color);
   color: white;
   border: none;
   border-radius: 5px;
@@ -52,7 +52,7 @@
 }
 
 .quote-btn:hover {
-  background-color: #229943; 
+  background-color: var(--tertiary-color);
 }
 
 .navbar-bottom {
@@ -62,7 +62,7 @@
   height: 45px;
   padding: 0 0.5%;
   width: 100%;
-  background-color: #02213B; 
+  background-color: var(--primary-color);
 }
 
 .navbar-links-container {
@@ -91,11 +91,11 @@
 .navbar-links li::before {
   content: "→"; /* Substitui por uma seta, por exemplo */
   margin-right: 5px; /* Espaçamento opcional */
-  color: #ffffff; /* Cor do símbolo */
+  color: var(--tertiary-color); /* Cor do símbolo */
 }
 
 .navbar-links li a {
-  color: #ffffff; /* Azul mais escuro */
+  color: white;
   text-decoration: none;
   font-size: 1.5rem;
   font-weight: 400;
@@ -104,7 +104,7 @@
 }
 
 .navbar-links li a:hover {
-  color: #20D955; /* Verde mais claro ao passar o mouse */
+  color: var(--tertiary-color);
 }
 
 /* Ajustes responsivos */
@@ -167,7 +167,7 @@
     border: none;
     font-size: 2rem;
     cursor: pointer;
-    color: #263982;
+    color: var(--secondary-color);
     margin-right: 20px;
   }
 

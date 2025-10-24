@@ -4,14 +4,14 @@
   margin: 0 auto;
   padding: 20px;
   font-family: 'Titillium Web', sans-serif;
-  background-color: #f8f9fa; /* Fundo levemente cinza */
+  background-color: var(--background-color); /* Fundo levemente cinza */
   min-height: auto;
 }
 
 /* Título */
 .whyhireusTitle {
   text-align: center;
-  color: #014283;
+  color: var(--primary-color);
   font-size: 2rem;
   margin-bottom: 30px;
 }
@@ -72,13 +72,13 @@
 }
 
 .whyhireusCard h3 {
-  color: #102240;
+  color: var(--primary-color);
   margin-bottom: 1rem;
   font-size: 1.6rem;
 }
 
 .whyhireusCard p {
-  color: #666;
+  color: var(--text-color);
   line-height: 1.6;
   font-size: 1.2rem;
 }
@@ -104,7 +104,7 @@
 /* Texto formatado */
 .formattedText {
   text-align: justify;
-  color: #014283;
+  color: var(--primary-color);
   max-width: 800px;
   margin: 0 auto 30px;
   line-height: 1.8;
@@ -143,7 +143,7 @@
   content: "•";
   position: absolute;
   left: -20px;
-  color: #4caf50;
+  color: var(--secondary-color);
   font-weight: bold;
 }
 

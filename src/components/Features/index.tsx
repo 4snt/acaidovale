@@ -4,19 +4,19 @@ import featuresimage from "../../assets/features/featuresimage.jpg"
 
 const features = [
   {
-    title: "Our Commitment to Spotless Results",
+    title: "Açaí autêntico de Diamantina",
     description:
-      "With decades of expertise, we know how to deliver a flawless clean that fits your budget and schedule. Not satisfied? We’ll make it right—guaranteed!",
+      "Produzido com ingredientes selecionados, direto da região. Sabor e qualidade que conquistam todos!",
   },
   {
-    title: "Trusted and Screened Cleaning Professionals",
+    title: "Delivery rápido e fácil",
     description:
-      "Our employees are trained, insured and background checked for peace of mind. We are locally owned and operated.",
+      "Peça pelo site e receba em casa, fresquinho e gelado. Atendimento ágil para toda Diamantina.",
   },
   {
-    title: "Customized Cleaning",
+    title: "Monte do seu jeito",
     description:
-      "Don't settle for a one-size-fits-all approach to cleaning. Let us create a customized cleaning plan tailored to your needs.",
+      "Escolha toppings, tamanhos e combos especiais. Experimente o verdadeiro açaí personalizado!",
   },
 ];
 
@@ -44,7 +44,7 @@ const Features: React.FC = () => {
         <div className="features-image">
           <img
             src = {photo[0].photo}
-            alt="Cleaning Service"
+            alt="Açaí do Vale Diamantina"
             className="responsive-image"
           />
         </div>

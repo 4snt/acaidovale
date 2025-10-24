@@ -21,23 +21,23 @@
   .feature-card {
     display: flex;
     align-items: flex-start;
-    background: #fcfff9;
+    background: var(--background-color);
     padding: 15px;
     border-radius: 10px;
-    border: 1px solid #263982;
-    border-left: 5px solid #263982; /* Borda esquerda mais grossa */
+    border: 1px solid var(--primary-color);
+    border-left: 5px solid var(--primary-color); /* Borda esquerda mais grossa */
     box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
     transition: all 0.3s ease-in-out;
   }
   
   .feature-card:hover {
-    box-shadow: 0px 6px 15px rgba(32, 217, 85, 0.3);
+    box-shadow: 0px 6px 15px rgba(var(--secondary-color-rgb), 0.3);
     transform: translateY(-3px);
   }
   
   .feature-icon {
     font-size: 24px;
-    color: #014283;
+    color: var(--primary-color);
     margin-right: 15px;
   }
   
@@ -45,13 +45,13 @@
     font-size: 27px;
     font-weight: bold;
     margin-bottom: 5px;
-    color: #014283;
+    color: var(--primary-color);
   }
   
   .feature-description {
     font-weight: 700;
     font-size: 18px !important;
-    color: #014283;
+    color: var(--primary-color);
   }
   
   .features-image {

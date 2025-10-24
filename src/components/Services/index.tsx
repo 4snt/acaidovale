@@ -11,22 +11,22 @@ import cleaningtipsimage from "../../assets/services/cleaningtipsimage.jpg"
 
 const services = [
   {
-    title: "Residential Services",
+    title: "Açaí Tradicional",
     icon: housecleaningsvg,
     image: residentialcleaningimage,
   },
   {
-    title: "Comercial Cleaning",
+    title: "Açaí com Toppings",
     icon: ComercialCleaningsvg,
     image: comercialcleaningimage,
   },
   {
-    title: "Why Hire Us?",
+    title: "Combo Família",
     icon: whyhireussvg,
     image: whyhireusimage,
   },
   {
-    title: "Cleaning Tips",
+    title: "Dicas de Consumo",
     icon: cleaningtipssvg,
     image: cleaningtipsimage,
   },
@@ -34,52 +34,46 @@ const services = [
 
 const allReviews = [
   {
-    name: "Davis R.",
+    name: "João D.",
     rating: 5,
     comment:
-      "Our cleaning team arrived promptly and started cleaning immediately. They were very friendly and took great care to ensure they did a good job.",
+      "O melhor açaí de Diamantina! Entrega super rápida e sabor incrível. Recomendo demais!",
   },
   {
-    name: "Sam F.",
+    name: "Maria F.",
     rating: 5,
     comment:
-      "Wow! I'm so impressed with the cleaning team. This is the first time I had my home professionally cleaned, and it was amazing!",
+      "Açaí fresquinho, chegou gelado e do jeito que pedi. Atendimento nota 10!",
   },
   {
-    name: "Karen S.",
-    rating: 4.5,
+    name: "Pedro S.",
+    rating: 4.8,
     comment:
-      "The staff did an excellent job. The office was attentive to my request, and the cleaning team was thorough.",
+      "Monte seu açaí como quiser, várias opções de toppings. Delivery eficiente!",
+  },
+  {
+    name: "Ana P.",
+    rating: 5,
+    comment:
+      "Experiência excelente, sabor tradicional e entrega rápida. Voltarei a pedir!",
   },
   {
     name: "Lucas M.",
     rating: 5,
     comment:
-      "Exceptional service! The team was very professional and left my house sparkling clean. Highly recommend!",
-  },
-  {
-    name: "Ana P.",
-    rating: 4.8,
-    comment:
-      "Great experience from start to finish. The cleaners were punctual and did an amazing job. Will definitely use again.",
-  },
-  {
-    name: "Carlos S.",
-    rating: 5,
-    comment:
-      "I'm very satisfied with the service. The team was very thorough and paid attention to every detail. My house has never been so clean!",
+      "Combo família é perfeito para o fim de semana. Todo mundo adorou!",
   },
   {
     name: "Marina L.",
     rating: 4.7,
     comment:
-      "The cleaning was excellent! The team was very polite and professional. I'm very happy with the results.",
+      "Açaí do Vale é referência em Diamantina. Atendimento sempre cordial.",
   },
   {
     name: "Rafael C.",
     rating: 5,
     comment:
-      "Fantastic service! The team was very efficient and left my house spotless. I will definitely recommend to my friends.",
+      "Pedido fácil pelo site e entrega pontual. Recomendo para todos!",
   }
 ];
 
@@ -99,9 +93,9 @@ const Services: React.FC = () => {
 
   return (
     <section className="services-container">
-      <h2 className="services-title">How We Can Meet Your Cleaning Needs</h2>
+      <h2 className="services-title">Sabores e opções para todos os gostos</h2>
       <p className="services-description">
-        We offer high-quality residential cleaning services with a personal touch. Our trained professionals ensure your home is spotless, leaving you with more time to enjoy life.
+        Delivery de açaí tradicional, combos e toppings especiais. Peça online e receba em casa, fresquinho e gelado. Atendimento rápido em Diamantina!
       </p>
 
       <div className="services-grid">
@@ -118,7 +112,7 @@ const Services: React.FC = () => {
         ))}
       </div>
 
-      <h3 className="reviews-title">Customer Reviews</h3>
+  <h3 className="reviews-title">Depoimentos de clientes</h3>
       <div className="reviews-container">
         {allReviews.slice(0, visibleReviews).map((review, index) => (
           <div key={index} className="review-card">
@@ -133,7 +127,7 @@ const Services: React.FC = () => {
 
       <div className="services-cta">
         <button className="cta-button" onClick={toggleReviews}>
-          {expanded ? "Show Less Reviews" : "View More Reviews"}
+          {expanded ? "Ver menos depoimentos" : "Ver mais depoimentos"}
         </button>
       </div>
     </section>

@@ -15,11 +15,11 @@
   }
   
   .light-clean {
-    background: linear-gradient(to bottom right, #FF6A00, #EE0979);
+    background: linear-gradient(to bottom right, var(--secondary-color), var(--tertiary-color));
   }
   
   .deep-clean {
-    background: linear-gradient(to bottom right, #0061FF, #60EFFF);
+    background: linear-gradient(to bottom right, var(--primary-color), var(--secondary-color));
   }
   
   h2 {
@@ -68,14 +68,14 @@
     padding: 10px 15px;
     font-size: 14px;
     font-weight: bold;
-    color: black;
-    background-color: yellow;
+    color: var(--text-color);
+    background-color: var(--tertiary-color);
     border: none;
     border-radius: 5px;
     cursor: pointer;
   }
   
   .btn:hover {
-    background-color: gold;
+    background-color: var(--secondary-color);
   }
   
