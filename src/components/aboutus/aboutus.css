@@ -1,0 +1,95 @@
+.whyhireusContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Titillium Web', sans-serif;
+  background-color: #f8f9fa;
+  min-height: auto;
+}
+
+.whyhireusTitle {
+  text-align: center;
+  color: #014283;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.whyhireusGrid {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.whyhireusLeft {
+  flex: 0 0 55%;
+  max-width: 550px;
+}
+
+.aboutusImage {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: contain;
+  aspect-ratio: auto;
+}
+
+.whyhireusRight {
+  flex: 1;
+}
+
+.contacts-wrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 2rem;
+}
+
+.contact-profile {
+  text-align: center;
+  flex: 1;
+  color: #014283;
+}
+
+.contact-info {
+  margin: 1rem 0;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 0.5rem 0;
+}
+
+.contact-icon {
+  font-size: 1.2rem;
+  color: #014283;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.social-icon {
+  font-size: 1.5rem;
+  color: #014283;
+  transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+  color: #012a5c;
+}
+
+@media (max-width: 768px) {
+  .whyhireusGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .contacts-wrapper {
+    flex-direction: column;
+  }
+}

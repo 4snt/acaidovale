@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://daltocleaning.com/sitemap.xml
+
+# Não permitir acesso a arquivos privados ou administrativos
+Disallow: /private/
+Disallow: /admin/
+Disallow: /backup/
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /*.sql$
+Disallow: /*.php$
+Disallow: /*.js$
+Disallow: /*.css$ 

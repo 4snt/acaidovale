@@ -1,0 +1,446 @@
+/* Color Palette */
+:root {
+    --marian-blue: #263982;
+    --celtic-blue: #286EBE;
+    --picton-blue: #49ABE4;
+    --pigment-green: #229943;
+    --malachite: #20D955;
+  }
+  
+  /* Container for everything */
+  .quote-form-container {
+    max-width: 80%;
+    margin: 5px auto;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 8px;
+    border-radius: 8px;
+    position: relative;
+    z-index: 4;
+    border: 2px solid var(--marian-blue);
+    box-shadow: 0 4px 8px rgba(38, 57, 130, 0.1);
+    height: auto;
+    max-height: 90vh; /* Limita altura máxima */
+    overflow-y: auto; /* Permite rolagem se necessário */
+  }
+  
+  /* Extra small devices (phones, 480px and down) */
+  @media (max-width: 480px) {
+    .quote-form-container {
+      max-width: 90%;
+      margin: 5px auto;
+      padding: 8px;
+    }
+    
+    .quote-form input,
+    .quote-form select,
+    .quote-form button {
+      font-size: 12px;
+      padding: 6px;
+      margin-bottom: 8px;
+    }
+    
+    .tagline {
+      font-size: 0.9rem;
+      margin-bottom: 10px;
+    }
+
+    .rating-inline {
+      margin-bottom: 8px;
+    }
+
+    .rating-text {
+      font-size: 0.75rem;
+    }
+
+    .stars {
+      font-size: 0.9rem;
+    }
+  }
+  
+  /* Small devices (large phones, 481px and up) */
+  @media (min-width: 481px) and (max-width: 767px) {
+    .quote-form-container {
+      max-width: 85%;
+      margin: 8px auto;
+      padding: 12px;
+    }
+    
+    .quote-form input,
+    .quote-form select,
+    .quote-form button {
+      font-size: 13px;
+      padding: 8px;
+      margin-bottom: 10px;
+    }
+    
+    .tagline {
+      font-size: 1rem;
+      margin-bottom: 12px;
+    }
+  }
+  
+  /* Medium devices (tablets, 768px and up) */
+  @media (min-width: 768px) and (max-width: 1023px) {
+    .quote-form-container {
+      max-width: 75%;
+      margin: 15px auto;
+      padding: 20px 15px;
+    }
+    
+    .quote-form input,
+    .quote-form select,
+    .quote-form button {
+      font-size: 14px;
+      padding: 10px;
+      margin-bottom: 12px;
+    }
+  }
+  
+  /* Large devices (desktops, 1024px and up) */
+  @media (min-width: 1024px) and (max-width: 1279px) {
+    .quote-form-container {
+      max-width: 600px;
+      margin: 30px 0 0 40px;
+      padding: 30px 25px;
+    }
+    
+    .quote-form input,
+    .quote-form select,
+    .quote-form button {
+      font-size: 16px;
+      padding: 12px;
+    }
+    
+    .tagline {
+      font-size: 1.3rem;
+    }
+  }
+  
+  /* Extra large devices (large desktops, 1280px and up) */
+  @media (min-width: 1280px) {
+    .quote-form-container {
+      max-width: 700px;
+      margin: 40px 0 0 50px;
+      padding: 40px 30px;
+    }
+    
+    .quote-form input,
+    .quote-form select,
+    .quote-form button {
+      font-size: 18px;
+      padding: 15px;
+    }
+    
+    .tagline {
+      font-size: 1.5rem;
+    }
+  }
+  
+  /* Adjust contact row for smaller screens */
+  @media (max-width: 767px) {
+    .quote-form-container {
+      max-width: 90%;
+      margin: 20px auto;
+    }
+    
+    .quote-form input,
+    .quote-form select,
+    .quote-form button {
+      font-size: 14px;
+      padding: 10px;
+    }
+    
+    .tagline {
+      font-size: 1.1rem;
+    }
+    
+    .contact-row {
+      flex-direction: column;
+      gap: 4px;
+    }
+    
+    .contact-toggle {
+      justify-content: center;
+      margin-top: 4px;
+    }
+    
+    .contact-toggle button {
+      padding: 4px 8px;
+      font-size: 12px;
+    }
+
+    .date-picker-input {
+      padding: 6px;
+      font-size: 12px;
+    }
+  }
+  
+  /* Catchphrase at the top */
+  .tagline {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+    color: var(--marian-blue);
+    font-weight: 600;
+  }
+  
+  /* The Form */
+  .quote-form {
+    width: 100%;
+  }
+  
+  /* Inputs & Selects & Buttons */
+  .quote-form input,
+  .quote-form select,
+  .quote-form button {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid var(--marian-blue);
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.95);
+    font-size: 15px;
+    color: var(--marian-blue);
+    transition: all 0.3s ease;
+  }
+  
+  .quote-form input::placeholder,
+  .quote-form select {
+    color: var(--marian-blue);
+    opacity: 0.8;
+  }
+  
+  /* Contact Row (Name/Email/Phone toggles) */
+  .contact-row {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .contact-toggle {
+    display: flex;
+    gap: 5px;
+  }
+  
+  .contact-toggle button {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #f5f5f5;
+    cursor: pointer;
+  }
+  
+  .contact-toggle button.active {
+    background: var(--marian-blue);
+    color: white;
+    border-color: var(--marian-blue);
+  }
+  
+  /* Date + Rating Inline Row */
+  .date-and-rating-row {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start; /* or center, if you prefer */
+  }
+  
+  .date-picker-container {
+    flex: 1; /* let date grow if needed */
+  }
+  
+  .date-picker-input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid rgba(72, 198, 224, 0.5);
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.9);
+    font-size: 15px;
+    color: #333;
+  }
+  
+  /* Inline Rating */
+  .rating-inline {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+  }
+  
+  .stars {
+    font-size: 1rem; /* Smaller star size */
+    color: #FFD700;
+    margin-bottom: 5px;
+  }
+  
+  .rating-text {
+    font-size: 0.85rem;
+    color: var(--marian-blue);
+  }
+  
+  /* Submit Button */
+  .submit-button {
+    background-color: var(--marian-blue);
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: 600;
+  }
+  
+  .submit-button:hover {
+    background-color: #1d2c6b; /* Slightly darker blue on hover */
+  }
+  
+  /* GDPR Modal */
+  .gdpr-modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.95);
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 500px;
+    width: 90%;
+    color: white;
+    z-index: 1000;
+  }
+  
+  .gdpr-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.75);
+    z-index: 999;
+  }
+  
+  .modal-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+  }
+  
+  .modal-buttons button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #333;
+    color: white;
+  }
+  
+  .modal-buttons button:last-child {
+    background-color: #4CAF50; /* or var(--pigment-green) if you prefer */
+  }
+  
+  .gdpr-modal h3 {
+    margin-top: 0;
+    color: #4CAF50;
+  }
+  
+  .gdpr-modal p {
+    line-height: 1.5;
+    font-size: 14px;
+  }
+  
+  .quote-modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    max-width: 600px;
+    width: 90%;
+    z-index: 1000;
+  }
+  
+  .quote-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+  }
+  
+  .close-modal {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #666;
+  }
+  
+  .close-modal:hover {
+    color: #333;
+  }
+  
+  /* Específico para 720p e resoluções similares */
+  @media screen and (max-height: 720px) {
+    .quote-form-container {
+      max-width: 85%;
+      padding: 15px;
+      margin: 10px auto;
+      max-height: 680px;
+    }
+
+    .quote-form input,
+    .quote-form select,
+    .quote-form button {
+      font-size: 14px;
+      padding: 10px;
+      margin-bottom: 10px;
+    }
+
+    .tagline {
+      font-size: 1.1rem;
+      margin-bottom: 12px;
+    }
+
+    .rating-inline {
+      margin-bottom: 10px;
+    }
+
+    .stars {
+      font-size: 1rem;
+    }
+
+    .rating-text {
+      font-size: 0.8rem;
+    }
+
+    .contact-toggle button {
+      padding: 6px 10px;
+      font-size: 13px;
+    }
+
+    .submit-button {
+      margin-top: 8px;
+      padding: 10px !important;
+    }
+  }
+  
+  /* Ajuste específico para altura muito pequena */
+  @media screen and (max-height: 600px) {
+    .quote-form-container {
+      max-width: 75%;
+      padding: 10px;
+      margin: 5px auto;
+      max-height: 590px;
+    }
+
+    .tagline {
+      font-size: 1rem;
+      margin-bottom: 10px;
+    }
+  }
+  
+  

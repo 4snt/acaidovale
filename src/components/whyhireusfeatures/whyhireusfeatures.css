@@ -1,0 +1,173 @@
+/* Container geral */
+.whyhireusContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Titillium Web', sans-serif;
+  background-color: #f8f9fa; /* Fundo levemente cinza */
+  min-height: auto;
+}
+
+/* Título */
+.whyhireusTitle {
+  text-align: center;
+  color: #014283;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+@media (min-width: 768px) {
+  .whyhireusTitle {
+    font-size: 3rem;
+  }
+}
+
+/* Container grid */
+.whyhireusGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-bottom: 20px;
+}
+
+/* Para telas menores, stack em uma única coluna */
+@media (max-width: 768px) {
+  .whyhireusGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .whyhireusImage {
+    order: -1; /* Imagem primeiro */
+  }
+}
+
+/* Parte esquerda */
+.whyhireusLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Estilo dos cartões */
+.whyhireusCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+/* Card individual */
+.whyhireusCard {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.whyhireusCard:hover {
+  transform: translateY(-5px);
+}
+
+.whyhireusCard h3 {
+  color: #102240;
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+}
+
+.whyhireusCard p {
+  color: #666;
+  line-height: 1.6;
+  font-size: 1.2rem;
+}
+
+/* Parte direita */
+.whyhireusRight {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+  text-align: center;
+}
+
+/* Imagem */
+.whyhireusImage {
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto 20px;
+  display: block;
+  text-align: center;
+}
+
+/* Texto formatado */
+.formattedText {
+  text-align: justify;
+  color: #014283;
+  max-width: 800px;
+  margin: 0 auto 30px;
+  line-height: 1.8;
+  font-size: 1.2rem;
+}
+
+@media (min-width: 768px) {
+  .formattedText {
+    font-size: 1.3rem;
+    max-width: 1000px;
+    padding: 0 40px;
+  }
+}
+
+/* Parágrafo */
+.formattedParagraph {
+  margin-bottom: 1.5em;
+  text-align: justify;
+  font-size: inherit; /* Herda o tamanho da fonte do .formattedText */
+}
+
+/* Lista */
+.formattedList {
+  margin: 20px 0;
+  padding-left: 20px;
+}
+
+.formattedListItem {
+  margin-bottom: 10px;
+  position: relative;
+  list-style: none;
+}
+
+/* Bullet personalizado */
+.formattedListItem::before {
+  content: "•";
+  position: absolute;
+  left: -20px;
+  color: #4caf50;
+  font-weight: bold;
+}
+
+/* Mapa */
+.mapContainer {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  padding: 0 20px;
+}
+
+.mapIframe {
+  border: 0;
+  width: 90%;
+  height: 300px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsividade do mapa */
+@media (min-width: 768px) {
+  .mapIframe {
+    width: 100%;
+    height: 450px;
+    max-width: 1200px;
+  }
+}

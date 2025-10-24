@@ -1,0 +1,164 @@
+.services-container {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #f8f8f8;
+}
+
+.services-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #263982;
+}
+
+.services-description {
+  font-size: 20px;
+  color: #263982;
+  max-width: 600px;
+  margin: 0 auto 30px;
+}
+
+/* GRID PARA EXIBIÇÃO DOS SERVIÇOS */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* CARD DE SERVIÇO */
+.service-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  cursor: pointer;
+  position: relative;
+  width: 900px;
+  color: #263982;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 15px rgba(32, 217, 85, 0.3);
+}
+
+.service-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+
+/* ÍCONES DENTRO DO CARD */
+.service-content {
+  padding: 15px;
+  font-weight: 600 !important;
+}
+
+.service-content * {
+  font-weight: inherit !important;
+}
+
+.service-icon {
+  width: 50px;
+  height: 50px;
+  margin: 10px auto;
+}
+
+.service-icon img {
+  width: 100%;
+}
+
+/* AVALIAÇÕES */
+.reviews-title {
+  font-size: 22px;
+  font-weight: bold;
+  color: #263982;
+  margin-top: 40px;
+}
+
+.reviews-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  justify-content: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.review-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 550px;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  color: #263982;
+}
+
+.review-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 15px rgba(32, 217, 85, 0.3);
+}
+
+.review-comment {
+  font-style: italic;
+  font-size: 16px;
+  color: #263982;
+}
+
+.review-author {
+  font-weight: bold;
+  margin-top: 10px;
+  font-size: 18px;
+  color: #263982;
+}
+
+.review-rating {
+  font-size: 16px;
+  color: gold;
+}
+
+/* BOTÃO */
+.cta-button {
+  background-color: #229943;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.cta-button:hover {
+  background-color: #20D955;
+  transform: scale(1.05);
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .service-image {
+    display: none;
+  }
+  
+  .service-card {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}

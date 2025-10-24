@@ -1,0 +1,29 @@
+.comparison-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 300px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.2);
+    color: white;
+    text-align: center;
+}
+
+.regular-clean {
+    background: linear-gradient(to bottom right, #4CAF50, #8BC34A);
+}
+
+.deep-clean {
+    background: linear-gradient(to bottom right, #2196F3, #03A9F4);
+}
+
+.move-out {
+    background: linear-gradient(to bottom right, #F44336, #E91E63);
+}
+
